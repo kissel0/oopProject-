@@ -1,0 +1,15 @@
+MoveUp w
+MoveDown s
+MoveLeft a
+MoveRight d
+UseAbility e
+EndTurn t
+ExitToMenu m
+SaveGame f
+LoadGame l
+Select1 1
+Select2 2
+Select3 3
+Select4 4
+Cancel 0
+Confirm r
